@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🎵 TuneBot
+<img src="docs/banner.png" alt="TuneBot, a self-hosted music bot for Discord" width="100%">
+
+# TuneBot
 
 **A simple, self-hosted music bot for Discord.**
 Type `/play`, and it joins your voice channel and starts the music.
@@ -75,6 +77,8 @@ TuneBot is self-hosted: you run your own copy of the bot. Setup takes about 10 m
 4. Open the URL it generates and add the bot to your server.
 
 TuneBot doesn't need any privileged intents.
+
+Optional: on the **Bot** page, upload [`docs/avatar.png`](docs/avatar.png) as the bot's profile picture.
 
 ### 2. Get the code and add your token
 
@@ -168,6 +172,7 @@ bot/
     ├── queue.py     # queue logic: loop modes, move, remove, shuffle
     └── source.py    # finds songs with yt-dlp and streams them through FFmpeg
 tests/               # pytest: queue, player loop (with a fake voice client), helpers
+docs/                # banner and avatar images (SVG sources included)
 ```
 
 Run the tests:
