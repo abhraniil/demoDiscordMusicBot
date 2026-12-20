@@ -1,0 +1,3 @@
+discord.py[voice]>=2.7.1   # 2.7+ supports Discord's DAVE voice encryption, required for voice since March 2026
+yt-dlp[default]            # [default] includes yt-dlp-ejs, which YouTube needs (with a JavaScript runtime such as Deno)
+python-dotenv>=1.0
