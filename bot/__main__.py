@@ -1,4 +1,4 @@
-"""Start the bot with: python -m bot"""
+"""TuneBot. Start it with: python -m bot"""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from discord.ext import commands
 from .config import Config, ConfigError
 from .music.cog import Music
 
-log = logging.getLogger("bot")
+log = logging.getLogger("tunebot")
 
 
 class MusicBot(commands.Bot):
@@ -33,7 +33,7 @@ class MusicBot(commands.Bot):
             log.info("Synced %d commands globally", len(synced))
 
     async def on_ready(self) -> None:
-        log.info("Logged in as %s in %d servers", self.user, len(self.guilds))
+        log.info("TuneBot logged in as %s in %d servers", self.user, len(self.guilds))
         await self.change_presence(activity=discord.Activity(type=discord.ActivityType.listening, name="/play"))
 
 
