@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 300 300">
-<defs><linearGradient id="iconbg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
-<rect width="300" height="300" fill="url(#iconbg)"/>
-<g transform="translate(150,150) scale(0.82) translate(-177,-142)"><g fill="#ffffff"><path d="M118 78 L210 58 L210 178 A34 28 0 1 1 186 152 L186 98 L142 108 L142 198 A34 28 0 1 1 118 172 Z"/></g>
-<g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="10" opacity="0.85">
-<path d="M236 112 Q256 140 236 168"/><path d="M256 92 Q290 140 256 188" opacity="0.6"/></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" fill="#18181b"/><rect x="104" y="201" width="40" height="110" rx="20" fill="#f5f5f7"/><rect x="170" y="156" width="40" height="200" rx="20" fill="#f5f5f7"/><rect x="236" y="116" width="40" height="280" rx="20" fill="#f5f5f7"/><rect x="302" y="171" width="40" height="170" rx="20" fill="#f5f5f7"/><rect x="368" y="136" width="40" height="240" rx="20" fill="#f5f5f7"/></svg>
